@@ -1,0 +1,28 @@
+{
+  "projects": [
+    { "id": "p-001", "name": "Refonte du site web", "description": "Moderniser l'expérience et la présence en ligne de l'équipe.", "color": "#7165e3", "dueDate": "2026-12-20", "createdAt": "2026-10-02" },
+    { "id": "p-002", "name": "Application mobile", "description": "Lancer une première version de l'application mobile.", "color": "#e9a23b", "dueDate": "2027-01-15", "createdAt": "2026-10-12" },
+    { "id": "p-003", "name": "Campagne de lancement", "description": "Préparer les contenus et la communication de lancement.", "color": "#36a58a", "dueDate": "2026-12-12", "createdAt": "2026-10-18" },
+    { "id": "p-004", "name": "Espace client", "description": "Un portail simple pour le suivi des demandes clients.", "color": "#dc6b83", "dueDate": "2027-02-05", "createdAt": "2026-10-28" }
+  ],
+  "members": [
+    { "id": "m-001", "name": "Hibe Lucado", "role": "Chef de projet", "initials": "HL", "color": "#7165e3" },
+    { "id": "m-002", "name": "Remadji Sandrine", "role": "Designer UI/UX", "initials": "AS", "color": "#e9a23b" },
+    { "id": "m-003", "name": "Tiegué Onesime", "role": "Développeur", "initials": "NM", "color": "#36a58a" },
+    { "id": "m-004", "name": "Eben Tao", "role": "Marketing", "initials": "LD", "color": "#dc6b83" }
+  ],
+  "tasks": [
+    { "id": "t-001", "title": "Atelier de cadrage", "description": "Définir les objectifs et le périmètre du nouveau site.", "projectId": "p-001", "assigneeId": "m-001", "priority": "high", "status": "done", "dueDate": "2026-11-02", "createdAt": "2026-10-02" },
+    { "id": "t-002", "title": "Auditer le site existant", "description": "Lister les points de friction et les pages à conserver.", "projectId": "p-001", "assigneeId": "m-002", "priority": "medium", "status": "done", "dueDate": "2026-11-12", "createdAt": "2026-10-03" },
+    { "id": "t-003", "title": "Créer les maquettes", "description": "Préparer les écrans principaux sur mobile et desktop.", "projectId": "p-001", "assigneeId": "m-002", "priority": "high", "status": "in_progress", "dueDate": "2026-12-06", "createdAt": "2026-10-20" },
+    { "id": "t-004", "title": "Intégrer la page d'accueil", "description": "Développer une page accessible et responsive.", "projectId": "p-001", "assigneeId": "m-003", "priority": "medium", "status": "todo", "dueDate": "2026-12-14", "createdAt": "2026-11-01" },
+    { "id": "t-005", "title": "Recette et mise en ligne", "description": "Tester le parcours complet avant publication.", "projectId": "p-001", "assigneeId": "m-001", "priority": "low", "status": "todo", "dueDate": "2026-12-20", "createdAt": "2026-11-03" },
+    { "id": "t-006", "title": "Cartographier les parcours", "description": "Décrire les parcours prioritaires de l'application.", "projectId": "p-002", "assigneeId": "m-001", "priority": "medium", "status": "done", "dueDate": "2026-11-18", "createdAt": "2026-10-14" },
+    { "id": "t-007", "title": "Concevoir l'écran de connexion", "description": "Créer une expérience de connexion simple et sûre.", "projectId": "p-002", "assigneeId": "m-002", "priority": "high", "status": "in_progress", "dueDate": "2026-12-19", "createdAt": "2026-10-21" },
+    { "id": "t-008", "title": "Configurer la navigation", "description": "Mettre en place les routes principales de l'application.", "projectId": "p-002", "assigneeId": "m-003", "priority": "high", "status": "todo", "dueDate": "2026-12-25", "createdAt": "2026-11-02" },
+    { "id": "t-009", "title": "Préparer le calendrier éditorial", "description": "Planifier les publications des prochaines semaines.", "projectId": "p-003", "assigneeId": "m-004", "priority": "medium", "status": "in_progress", "dueDate": "2026-11-28", "createdAt": "2026-10-20" },
+    { "id": "t-010", "title": "Rédiger les annonces", "description": "Décliner le message de lancement pour chaque canal.", "projectId": "p-003", "assigneeId": "m-004", "priority": "low", "status": "todo", "dueDate": "2026-12-08", "createdAt": "2026-10-22" },
+    { "id": "t-011", "title": "Définir les besoins clients", "description": "Recueillir et prioriser les besoins du portail.", "projectId": "p-004", "assigneeId": "m-001", "priority": "high", "status": "todo", "dueDate": "2027-01-10", "createdAt": "2026-10-29" },
+    { "id": "t-012", "title": "Dessiner le tableau de bord", "description": "Explorer une première proposition de tableau de bord.", "projectId": "p-004", "assigneeId": "m-002", "priority": "medium", "status": "todo", "dueDate": "2027-01-18", "createdAt": "2026-11-02" }
+  ]
+}

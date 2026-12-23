@@ -1,0 +1,8 @@
+.task-card-controls{display:flex;align-items:center;gap:3px}
+.task-status-mini{max-width:83px;border:0;border-radius:4px;padding:4px 17px 4px 6px;font-size:7px;font-weight:600;outline:0}
+.task-menu-button{display:grid;place-items:center}
+.task-delete-button,.table-delete-button{border:0;background:transparent;color:#a1a4b1;padding:5px;border-radius:5px;display:inline-grid;place-items:center}
+.task-delete-button:hover,.table-delete-button:hover{background:#fff0f2;color:#d3647b}
+.table-actions{display:flex;align-items:center;gap:2px}
+.table-delete-button{padding:4px}
+@media(max-width:560px){.kanban-columns{grid-template-columns:minmax(0,1fr)}.kanban-column,.kanban-card-list,.kanban-card-wrap,.task-card{min-width:0}.kanban-card-list{grid-template-columns:minmax(0,1fr)}}
